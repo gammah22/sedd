@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Anmeldung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-wrapper">
+        <div class="login-card">
+
+            <div class="logo">
+                <img src="download (1).jpg" alt="Mein Logo">
+            </div>
+
+            <h2>Anmelden</h2>
+            <p class="subtitle">Melden Sie sich mit Ihrer E-Mail-Adresse an</p>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="email" id="email" name="email" placeholder="E-Mail-Adresse" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="password" name="password" placeholder="Passwort" required>
+                </div>
+
+                <button type="submit" id="loginButton">Login</button>
+
+                <div class="links">
+                    <a href="#">Passwort vergessen?</a>
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- EmailJS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
